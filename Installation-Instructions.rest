@@ -20,13 +20,13 @@ wxPython
 
 RIDE's GUI is implemented using wxPython_ toolkit.
 
-When installing wxPython, there are a series of requirements that should be installed automatically, but in some cases is better to install them before. For example, numpy under Python 2.7, requires version 1.16.1, and it can be installed before installing RIDE.
+When installing wxPython, there are a series of requirements that should be installed automatically, but in some cases is better to install them before. For example, numpy under Python 2.7, requires version 1.16.1, and it can be installed before installing RIDE::
 
       pip install numpy==1.16.1
 
 
 On Linux is better to install wxPython before installing RIDE. This is because the correct package should be downloaded or installed directly from wxPython_. Otherwise, the system will try to build the installation package and this takes time and not allways succeeds.
-For example, for Ubuntu 18.0.4 with Python 3.7 and GTK3, you could use:
+For example, for Ubuntu 18.0.4 with Python 3.7 and GTK3, you could use::
 
       sudo python3 -m pip install https://extras.wxpython.org/wxPython4/extras/linux/gtk3/ubuntu-18.04/wxPython-4.0.7.post2-cp37-cp37m-linux_x86_64.whl
 
@@ -67,17 +67,17 @@ RIDE can also be installed with pip_ (only ``pip`` is the recommended method), o
       pip install robotframework-ride
       easy_install robotframework-ride
 
-This installs the current released version of RIDE. You can install other versions in ``pre-release`` mode by using:
+This installs the current released version of RIDE. You can install other versions in ``pre-release`` mode by using::
 
       pip install --pre robotframework-ride
 
 This installation approach works on all operating systems but obviously requires you to have ``pip`` or ``easy_install`` installed. Notice that you may need to prefix the above commands with ``sudo`` on unixy machines.
 
-You can install the current development version with:
+You can install the current development version with::
 
       pip install https://github.com/robotframework/RIDE/archive/master.zip
 
-There are many options to ``pip`` like adding a ``-U`` when upgrading, or selecting a specific version, like in:
+There are many options to ``pip`` like adding a ``-U`` when upgrading, or selecting a specific version, like in::
 
       pip install -U robotframework-ride==1.7.4rc1
 

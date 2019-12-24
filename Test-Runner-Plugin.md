@@ -1,6 +1,4 @@
-==================
-Test Runner Plugin
-==================
+# Test Runner Plugin
 
 Introduction
 ============

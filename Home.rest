@@ -1,8 +1,8 @@
 RIDE is a test data editor for `Robot Framework`__ test data.
 
-**These pages have obsolete content and will change in the future.**
+**Most of these pages content is referring to versions up to 1.5.2.1 (but should be still valid).**
 
-The newest page is [[F.A.Q.]] (June 2019, RIDE v1.7.3.1)
+The newest page is [[F.A.Q.]] (June 2019, since RIDE v1.7.3.1)
 
   * Please read the [[Installation Instructions]] to get smoothly started.
   * [[Release Notes]] contains the list of enhancements/bug fixes per

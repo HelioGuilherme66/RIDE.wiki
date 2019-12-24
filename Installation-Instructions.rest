@@ -11,7 +11,7 @@ Preconditions
 Python
 ------
 
-RIDE runs only on the regular Python_, not on Jython nor IronPython. **Python 2.7** is the minimum version. but RIDE1.7.4 is the last version supporting Python 2.7. Pleas consider upgrading to Python 3. Notice that on OS X RIDE requires 32-bit Python version.
+RIDE runs only on the regular Python_, not on Jython nor IronPython. **Python 2.7** is the minimum version. but RIDE 1.7.4 is the last version supporting Python 2.7. Please consider upgrading to Python 3.6 or 3.7. Python 3.8 WILL ONLY BE SUPPORTED ON FUTURE RIDE 2.0.
 
 Most other operating systems than Windows have a recent enough Python installed by default. You can find Windows installers and plenty of other information from http://python.org.
 
@@ -20,23 +20,27 @@ wxPython
 
 RIDE's GUI is implemented using wxPython_ toolkit.
 
-wxPython requires numpy, and since the latest version on numpy doesn't support Python 2.7, numpy 1.16.1 must be installed before installing RIDE.
-```
-pip install numpy==1.16.1
-```
+When installing wxPython, there are a series of requirements that should be installed automatically, but in some cases is better to install them before. For example, numpy under Python 2.7, requires version 1.16.1, and it can be installed before installing RIDE.
 
+      pip install numpy==1.16.1
+
+
+On Linux is better to install wxPython before installing RIDE. This is because the correct package should be downloaded or installed directly from wxPython_. Otherwise, the system will try to build the installation package and this takes time and not allways succeeds.
+For example, for Ubuntu 18.0.4 with Python 3.7 and GTK3, you could use:
+
+      sudo python3 -m pip install https://extras.wxpython.org/wxPython4/extras/linux/gtk3/ubuntu-18.04/wxPython-4.0.7.post2-cp37-cp37m-linux_x86_64.whl
 
 
 Robot Framework
 ---------------
 
 If RIDE is used only to edit test cases, Robot Framework does not need to
-installed at all. However, the [[Test runner plugin]] requires Robot Framework
+installed at all (but we have it on the requirements file). However, the [[Test runner plugin]] requires Robot Framework
 to be `separately installed`__.
 
 .. note:: Directories added to `PATH` as part of the Robot Framework installation must
           not contain quotes. Otherwise RIDE may not be able to execute tests due to
-          a `bug in Python`__.
+          a `bug in Python`__ (this may not be true any longer, but still is good practice).
 
 __ https://github.com/robotframework/robotframework/blob/master/INSTALL.rst
 __ http://bugs.python.org/issue17023
@@ -44,7 +48,8 @@ __ http://bugs.python.org/issue17023
 Installation
 ============
 
-RIDE is distributed as separate installation packages for Windows and for other platforms, and these packages can be found from the `download page`_.
+RIDE is no longer distributed as separate installation packages for Windows and for other platforms. We want to install with an universal method and that is using ``pip``.
+However the zip package with source code is available from the `download page`_.
 
 Installing from source
 ----------------------
@@ -54,15 +59,27 @@ Installing from source
 * Go to the created directory and run ``python setup.py install``. Notice that on Linux or OS X you typically need to prefix the command with ``sudo``.
 
 
-Using `pip` or `easy_install`
+Using ``pip`` or ``easy_install``
 -----------------------------
 
-RIDE can also be installed with pip_ or easy_install_ using either of these commands::
+RIDE can also be installed with pip_ (only ``pip`` is the recommended method), or easy_install_ using either of these commands::
 
       pip install robotframework-ride
       easy_install robotframework-ride
 
+This installs the current released version of RIDE. You can install other versions in ``pre-release`` mode by using:
+
+      pip install --pre robotframework-ride
+
 This installation approach works on all operating systems but obviously requires you to have ``pip`` or ``easy_install`` installed. Notice that you may need to prefix the above commands with ``sudo`` on unixy machines.
+
+You can install the current development version with:
+
+      pip install https://github.com/robotframework/RIDE/archive/master.zip
+
+There are many options to ``pip`` like adding a ``-U`` when upgrading, or selecting a specific version, like in:
+
+      pip install -U robotframework-ride==1.7.4rc1
 
 Start-up
 ========
@@ -70,7 +87,7 @@ Start-up
 After a successful installation RIDE can be started from the command line by running ``ride.py``. Alternatively you can specify a file or directory to open as an argument like ``ride.py path/to/tests``.
 Starting from RIDE 0.54, you can also create a desktop shortcut during installation on Windows.
 
-On Windows running ``ride.py`` requires having ``<PythonInstallationDir>\Scripts`` on PATH. If `pybot` command to run tests with Robot Framework works you should be fine. If it does not, see 
+On Windows running ``ride.py`` requires having ``<PythonInstallationDir>\Scripts`` on PATH. If `robot` command to run tests with Robot Framework works you should be fine. If it does not, see 
 `Robot Framework installation instructions`__ for more information about setting PATH.
 
 If you use Cygwin on Windows, you may need to fix the shebang line in `ride.py` manually before running it.
@@ -150,7 +167,7 @@ Current version of invoke_ is::
 .. _easy_install: http://peak.telecommunity.com/DevCenter/EasyInstall
 .. _git: http://git-scm.com/
 .. _invoke: http://www.pyinvoke.org/
-.. _wxPython download page: http://sourceforge.net/projects/wxpython/files/wxPython/2.8.12.1/
+.. _wxPython download page: https://wxpython.org/pages/downloads/
 
 .. _download page:
 .. _Get the source distribution:

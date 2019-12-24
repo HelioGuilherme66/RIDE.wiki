@@ -15,7 +15,7 @@ Ride is started from command line with command `ride.py`.
 Use keyword completion
 ======================
 
-Keyword completion is available in the grid mode, when editing test case or user keyword, and in dialogs that edit setups and teardowns. Keyword completion can be invoked with `Ctrl-Space` or `Ctrl-Alt-Space` keyboard shortcuts. Keyword completion shows the keywords that are found either from the test suite or resource being edited, or from its imported resource files or libraries. [[This|Keyword Completion]] page describes in detail how the keywords are found.
+Keyword completion is available in both grid and text editors, when editing test case or user keyword, and in dialogs that edit setups and teardowns. Keyword completion can be invoked with `Ctrl-Space` or `Ctrl-Alt-Space` keyboard shortcuts. Keyword completion shows the keywords that are found either from the test suite or resource being edited, or from its imported resource files or libraries. [[This|Keyword Completion]] page describes in detail how the keywords are found.
 
 [[images/completionkw.png]]
 
@@ -23,7 +23,7 @@ Keyword completion is available in the grid mode, when editing test case or user
 View keyword documentation
 ==========================
 
-It is possible to view a documentation of a keyword by hovering a mouse over the name of the keyword and pressing down the control key.
+On grid editor is possible to view a documentation of a keyword by hovering a mouse over the name of the keyword and pressing down the control key.
 
 [[images/dockw.png]]
 
@@ -179,6 +179,6 @@ Tags are a simple and very powerful way of adding meta-data to tests. RIDE shows
 Debug a test case
 =================
 
-To set a break point add a new line above the problematic keyword use this "Comment | PAUSE"
+To set a break point add a new line above the problematic keyword use this "Comment | PAUSE" (this was modified to be case insensitive and flexible, so this is valid: "Comment | Pause here to do some debug.")
 When the test case is started it will run normally until it hits the special Comment.
 Then you can use the Continue, Next and Step over buttons on the Run tab.

@@ -1,8 +1,12 @@
+==================
+Test Runner Plugin
+==================
+
 Introduction
 ============
 
 The test runner adds a tab which lets you run robot tests directly within
-RIDE. It supports multiple "profiles" (profiles for "pybot" and "jybot" come
+RIDE. It supports multiple "profiles" (profiles for "robot" and "jybot" come
 with the plugin). It allows you to run an entire suite, or run a subset by
 checking a checkbox next to individual tests.
 

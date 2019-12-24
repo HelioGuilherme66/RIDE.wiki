@@ -47,6 +47,6 @@
      * Rows should also have a minimum size when manually changing the row size
      * Text wrapping should be configurable to support both [Word wrap and Word break](https://www.geeksforgeeks.org/what-is-the-difference-between-word-break-break-all-versus-word-wrap-break-word-in-css/)
 
-## Bugs we would like fixed in RIDE
+## Bugs we would like fixed in RIDE  ([All bugs?](https://github.com/robotframework/RIDE/issues?q=is%3Aopen+is%3Aissue+label%3Abug))
 
 1. [Don't spew warnings when we forget to use register_run_keyword](https://github.com/robotframework/ride/issues/1661) ([PR](https://github.com/robotframework/ride/issues/1662))
